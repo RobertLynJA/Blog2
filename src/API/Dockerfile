@@ -4,7 +4,7 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0-alpine AS base
 WORKDIR /app
 EXPOSE 8080
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0-alpine AS build
 WORKDIR /src
 COPY ["src/API/API.csproj", "API/"]
 COPY ["src/API.Tests/API.Tests.csproj", "API.Tests/"]
