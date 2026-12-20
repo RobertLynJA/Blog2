@@ -2,14 +2,5 @@
   "ConnectionStrings": {
     "DefaultConnection": "",
     "CosmosConnection": ""
-  },
-  "Auth0": {
-    "Authority": "",
-    "Audience": "",
-    "APIClientID": "",
-    "APIClientSecret": "",
-    "APIAudience": "",
-    "APIGrantType": "",
-    "APIRootURL": ""
   }
 }
